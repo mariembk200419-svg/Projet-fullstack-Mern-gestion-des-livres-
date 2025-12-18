@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "year": 1943
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949
+  },
+  {
+    "title": "L'Étranger",
+    "author": "Albert Camus",
+    "year": 1942
+  },
+  {
+    "title": "Harry Potter à l'école des sorciers",
+    "author": "J.K. Rowling",
+    "year": 1997
+  },
+  {
+    "title": "Le Seigneur des Anneaux",
+    "author": "J.R.R. Tolkien",
+    "year": 1954
+  },
+  {
+    "title": "Orgueil et Préjugés",
+    "author": "Jane Austen",
+    "year": 1813
+  },
+  {
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "year": 1862
+  },
+  {
+    "title": "Don Quichotte",
+    "author": "Miguel de Cervantes",
+    "year": 1605
+  }
+]

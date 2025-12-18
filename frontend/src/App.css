@@ -1,0 +1,548 @@
+/* App.css - Design Classique Raffiné */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #2d5a3c;
+  --primary-light: #4d8260;
+  --primary-dark: #1f4530;
+  --secondary: #9a7b4f;
+  --accent: #c9a96e;
+  --light: #f9f7f4;
+  --light-gray: #f0ede6;
+  --dark: #2a2a2a;
+  --text: #3a3a3a;
+  --text-light: #777777;
+  --border: #d4cdbd;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* === BASE STYLES === */
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: linear-gradient(135deg, #f9f7f4 0%, #f2efe8 100%);
+  min-height: 100vh;
+  padding: 35px;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* === TYPOGRAPHY === */
+h1 {
+  text-align: center;
+  font-size: 3.1rem;
+  font-weight: 700;
+  margin-bottom: 2.8rem;
+  color: var(--primary-dark);
+  position: relative;
+  padding-bottom: 1.2rem;
+  letter-spacing: -0.3px;
+}
+
+h1::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 3px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.6rem;
+  color: var(--primary-dark);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* === LAYOUT === */
+.main-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2.2rem;
+  margin-bottom: 2rem;
+}
+
+.form-list-section {
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.controls-card {
+  grid-column: 2;
+  height: fit-content;
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+/* === CARDS RAFFINÉES === */
+.card {
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 2.2rem;
+  margin: 1.2rem 0;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-3px);
+  border-color: var(--primary-light);
+}
+
+/* === FORMS RAFFINÉS === */
+.book-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.1rem;
+  align-items: end;
+}
+
+.compact-form {
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+.form-input {
+  padding: 1.1rem 1.3rem;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  font-size: 1rem;
+  background: white;
+  color: var(--text);
+  transition: all 0.3s ease;
+  font-family: inherit;
+  font-weight: 500;
+}
+
+.form-input::placeholder {
+  color: var(--text-light);
+  font-weight: 400;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: white;
+  box-shadow: 0 0 0 4px rgba(45, 90, 60, 0.08);
+  transform: translateY(-1px);
+}
+
+/* === BOUTONS RAFFINÉS === */
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1.2rem;
+}
+
+.compact-actions {
+  margin-top: 1.4rem;
+  justify-content: center;
+}
+
+.btn-primary, .btn-cancel, .btn-edit, .btn-delete, .btn-reset {
+  padding: 1.1rem 2.1rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.btn-primary, .btn-cancel {
+  padding: 1.1rem 2.1rem;
+}
+
+.btn-edit, .btn-delete {
+  padding: 0.7rem 1.3rem;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 8px;
+}
+
+.btn-reset {
+  padding: 0.9rem 1.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+  background: transparent;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 12px rgba(45, 90, 60, 0.2);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(45, 90, 60, 0.3);
+}
+
+.btn-cancel {
+  background: var(--secondary);
+  color: white;
+  box-shadow: 0 4px 12px rgba(154, 123, 79, 0.2);
+}
+
+.btn-cancel:hover {
+  background: #8a6d45;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(154, 123, 79, 0.3);
+}
+
+.btn-edit {
+  background: var(--primary-light);
+  color: white;
+  box-shadow: 0 2px 8px rgba(77, 130, 96, 0.2);
+}
+
+.btn-edit:hover {
+  background: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(77, 130, 96, 0.3);
+}
+
+.btn-delete {
+  background: #b23a2e;
+  color: white;
+  box-shadow: 0 2px 8px rgba(178, 58, 46, 0.2);
+}
+
+.btn-delete:hover {
+  background: #9a3228;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(178, 58, 46, 0.3);
+}
+
+.btn-reset {
+  background: white;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-reset:hover {
+  background: var(--light-gray);
+  transform: translateY(-2px);
+  border-color: var(--primary-light);
+  color: var(--primary);
+}
+
+/* === LISTE DES LIVRES RAFFINÉE === */
+.book-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.list-section {
+  max-height: 480px;
+  overflow-y: auto;
+  margin-top: 0.4rem;
+}
+
+.book-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  position: relative;
+  border-left: 4px solid var(--accent);
+}
+
+.book-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px 0 0 4px;
+}
+
+.book-item:hover {
+  transform: translateX(5px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--primary-light);
+}
+
+.book-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.book-title {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  line-height: 1.4;
+}
+
+.book-author {
+  font-size: 0.95rem;
+  color: var(--text);
+  font-style: normal;
+  font-weight: 500;
+}
+
+.book-year {
+  font-size: 0.85rem;
+  color: var(--primary);
+  background: var(--light-gray);
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  align-self: flex-start;
+  font-weight: 600;
+  border: 1px solid var(--border);
+}
+
+.actions {
+  display: flex;
+  gap: 0.7rem;
+  flex-shrink: 0;
+}
+
+/* === CONTROLES RAFFINÉS === */
+.controls-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+  margin: 1.2rem 0;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.control-group label {
+  font-weight: 600;
+  color: var(--text);
+  font-size: 0.9rem;
+  letter-spacing: 0.3px;
+}
+
+.control-select, .control-input {
+  padding: 0.9rem 1rem;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: white;
+  color: var(--text);
+  transition: all 0.3s ease;
+  font-family: inherit;
+  font-weight: 500;
+}
+
+.control-select:focus, .control-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(45, 90, 60, 0.08);
+}
+
+.control-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+/* === MODE ÉDITION RAFFINÉ === */
+.edit-mode {
+  background: rgba(201, 169, 110, 0.06);
+  border: 2px solid var(--accent);
+  border-radius: 12px;
+  padding: 1.8rem;
+  position: relative;
+  box-shadow: 0 8px 25px rgba(201, 169, 110, 0.1);
+}
+
+.edit-mode h2 {
+  color: var(--primary-dark);
+  margin-bottom: 1.2rem;
+  border-bottom: none;
+}
+
+/* === ÉTATS RAFFINÉS === */
+.results-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.2rem;
+  background: var(--light-gray);
+  border-radius: 10px;
+  margin-top: 1.2rem;
+  border: 1px solid var(--border);
+}
+
+.results-count {
+  font-weight: 700;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.active-filters {
+  font-size: 0.85rem;
+  color: var(--primary);
+  font-weight: 500;
+  font-style: normal;
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--text-light);
+  font-style: italic;
+  padding: 2.5rem;
+  background: var(--light-gray);
+  border-radius: 10px;
+  border: 2px dashed var(--border);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.loading {
+  text-align: center;
+  padding: 1.8rem;
+  color: var(--primary);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* === SCROLLBAR RAFFINÉE === */
+.list-section .book-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.list-section .book-list::-webkit-scrollbar-track {
+  background: var(--light-gray);
+  border-radius: 3px;
+}
+
+.list-section .book-list::-webkit-scrollbar-thumb {
+  background: var(--primary-light);
+  border-radius: 3px;
+}
+
+.list-section .book-list::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 1024px) {
+  .main-row {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+  
+  .form-list-section, .controls-card {
+    grid-column: 1;
+  }
+  
+  .form-list-section {
+    gap: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 25px 20px;
+  }
+  
+  h1 {
+    font-size: 2.4rem;
+  }
+  
+  .book-form {
+    grid-template-columns: 1fr;
+  }
+  
+  .book-item {
+    flex-direction: column;
+    gap: 0.9rem;
+    text-align: center;
+    padding: 1.2rem;
+  }
+  
+  .book-info {
+    align-items: center;
+  }
+  
+  .actions {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .form-actions, .compact-actions {
+    flex-direction: column;
+  }
+  
+  .controls-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .control-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  
+  .btn-reset {
+    flex: 1;
+    min-width: 140px;
+  }
+  
+  .main-row {
+    gap: 0.8rem;
+  }
+  
+  .edit-mode {
+    padding: 1.4rem;
+  }
+  
+  .list-section {
+    max-height: 380px;
+  }
+  
+  .book-list {
+    max-height: 320px;
+  }
+}
